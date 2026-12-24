@@ -1,0 +1,9 @@
+/build*
+cmake-build*
+captures/
+.DS_Store
+.cache
+.idea
+.vscode
+.claude
+compile_commands.json

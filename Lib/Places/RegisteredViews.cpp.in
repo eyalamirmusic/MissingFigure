@@ -1,0 +1,21 @@
+// Generated from the list in Lib/Places/CMakeLists.txt.
+#include <Places/RegisteredViews.h>
+@place_includes@
+namespace MissingFigure
+{
+namespace
+{
+void addAll(Vector<NamedView>& views, const Vector<NamedView>& more)
+{
+    for (const auto& view: more)
+        views.add(view);
+}
+} // namespace
+
+Vector<NamedView> collectRegisteredViews()
+{
+    auto views = Vector<NamedView> {};
+@place_views@    addAll(views, stairStudyNamedViews());
+    return views;
+}
+} // namespace MissingFigure
